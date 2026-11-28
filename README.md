@@ -31,12 +31,12 @@ I am a Software Engineer and Computer Science graduate from Bar-Ilan University.
 - **Tech:** C++, C, Linux, POSIX Sockets, Python, CMake.
 - **Impact:** Built a multithreaded server handling concurrent client access over POSIX sockets, replacing general-purpose allocation with custom memory pools sized to the workload to take allocation off the request hot path. Designed a length-prefixed binary protocol over raw TCP with framing, parsing and serialization implemented end to end, and built a Python stress-test suite covering thread safety, memory integrity and malformed input to locate throughput bottlenecks.
 
-**[Video Platform — Android & Web Clients](#)**
+**[Video Platform - Android & Web Clients](#)**
 
 - **Tech:** Android (Java), React, Node.js, Express, MongoDB.
 - **Impact:** Built a native Android client against a REST API that also serves a React web client, holding one API contract across two very different consumers. Split recommendations into a separate service behind a custom TCP protocol, with a fallback path that keeps the platform serving video when that service is unavailable.
 
-**[CogniMentor — Research Platform](https://github.com/AdirTamam1/CogniMentor)**
+**[CogniMentor - Research Platform](https://github.com/AdirTamam1/CogniMentor)**
 
 - **Tech:** TypeScript, Node.js, Express, MongoDB, Python, OpenCV, Tesseract.
 - **Impact:** Built the entire backend of an end-to-end research platform now operated by research staff themselves — data models, JWT authentication, and the exercises and live-mediation APIs. Engineered a declarative rule engine that validates exercise sequences through composable board operations, so new puzzle types require new operations rather than new validation code, and implemented content-addressed deduplication using an FNV-1a fingerprint over canonicalized state, making duplicate prevention a database guarantee.
