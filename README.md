@@ -1,6 +1,6 @@
 # Hi there, I'm Adir Tamam! 👋
 
-I am a Software Engineer and Computer Science graduate from Bar-Ilan University. I specialize in backend engineering and low-level systems programming on Linux — designing APIs and services, and building the concurrent, high-throughput machinery underneath them.
+I am a Software Engineer and Computer Science graduate from Bar-Ilan University. I specialize in backend engineering and low-level systems programming on Linux - designing APIs and services, and building the concurrent, high-throughput machinery underneath them.
 
 - I am passionate about the full depth of the server side — from REST API design, authentication and data modeling, down to custom memory pools, POSIX threading in C++ and binary protocols over raw TCP.
 - I thrive on the problems that only surface under sustained load: race conditions, allocation on the hot path, and throughput bottlenecks traced to root cause.
