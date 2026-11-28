@@ -1,8 +1,8 @@
 # Hi there, I'm Adir Tamam! 👋
 
-I am a Software Engineer and Computer Science graduate from Bar-Ilan University. I specialize in backend engineering and low-level systems programming on Linux - designing APIs and services, and building the concurrent, high-throughput machinery underneath them.
+I am a Software Engineer and Computer Science graduate from Bar-Ilan University. I specialize in backend engineering and low-level systems programming on Linux — designing APIs and services, and building the concurrent, high-throughput machinery underneath them.
 
-- I am passionate about the full depth of the server side - from REST API design, authentication and data modeling, down to custom memory pools, POSIX threading in C++ and binary protocols over raw TCP.
+- I am passionate about the full depth of the server side — from REST API design, authentication and data modeling, down to custom memory pools, POSIX threading in C++ and binary protocols over raw TCP.
 - I thrive on the problems that only surface under sustained load: race conditions, allocation on the hot path, and throughput bottlenecks traced to root cause.
 
 ## 🚀 About Me
@@ -22,7 +22,7 @@ I am a Software Engineer and Computer Science graduate from Bar-Ilan University.
 | **Linux & Systems** | POSIX Threads & Sockets, Multithreading & Concurrency, Race-Condition Analysis, Manual Memory Management, Custom Memory Pools, CMake/Make |
 | **Networking & Protocols** | TCP/IP, Sockets, Binary Protocol Design, Packet Framing, Parsing & Serialization |
 | **Full-Stack & Mobile** | Native Android (Java), React.js, Expo / React Native |
-| **Specialized** | Debugging & Profiling (GDB, Valgrind), Advanced Systems Programming (Grade: 100), Project Workshop (Grade: 96), C Programming (Grade: 93), Advanced Algorithms (Grade: 90), Docker, CI/CD |
+| **Specialized** | Debugging & Profiling (GDB, Valgrind), Advanced Systems Programming (Grade: 100), Project Workshop (Grade: 96), C Programming (Grade: 93), Advanced Algorithms (Grade: 90), Databases (Grade: 90), Docker, CI/CD |
 
 ## 🛠️ Featured Projects
 
