@@ -17,7 +17,7 @@ I am a Software Engineer and Computer Science graduate from Bar-Ilan University.
 
 | Category | Technologies |
 | --- | --- |
-| **Languages** | C++, C, Java, Python, Bash, TypeScript, SQL |
+| **Languages** | C++, C, Java, Python, Bash, TypeScript, JavaScript, SQL |
 | **Backend & APIs** | Node.js, Express.js, REST API Design, JWT Authentication, Data Modeling, MongoDB, Client-Server Architecture |
 | **Linux & Systems** | POSIX Threads & Sockets, Multithreading & Concurrency, Race-Condition Analysis, Manual Memory Management, Custom Memory Pools, CMake/Make |
 | **Networking & Protocols** | TCP/IP, Sockets, Binary Protocol Design, Packet Framing, Parsing & Serialization |
