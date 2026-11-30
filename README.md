@@ -39,7 +39,7 @@ I am a Software Engineer and Computer Science graduate from Bar-Ilan University.
 **[CogniMentor - Research Platform](https://github.com/AdirTamam1/CogniMentor)**
 
 - **Tech:** TypeScript, Node.js, Express, MongoDB, Python, OpenCV, Tesseract.
-- **Impact:** Built the entire backend of an end-to-end research platform now operated by research staff themselves — data models, JWT authentication, and the exercises and live-mediation APIs. Engineered a declarative rule engine that validates exercise sequences through composable board operations, so new puzzle types require new operations rather than new validation code, and implemented content-addressed deduplication using an FNV-1a fingerprint over canonicalized state, making duplicate prevention a database guarantee.
+- **Impact:** Built the entire backend of an end-to-end research platform now operated by research staff themselves - data models, JWT authentication, and the exercises and live-mediation APIs. Engineered a declarative rule engine that validates exercise sequences through composable board operations, so new puzzle types require new operations rather than new validation code, and implemented content-addressed deduplication using an FNV-1a fingerprint over canonicalized state, making duplicate prevention a database guarantee.
 
 ## 📫 Let's Connect!
 
