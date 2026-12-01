@@ -37,7 +37,7 @@ I am a Software Engineer and Computer Science graduate from Bar-Ilan University.
 - **Tech:** TypeScript, Node.js, Express, MongoDB, Python, OpenCV, Tesseract.
 - **Impact:** Built the entire backend of an end-to-end research platform now operated by research staff themselves - data models, JWT authentication, and the exercises and live-mediation APIs. Engineered a declarative rule engine that validates exercise sequences through composable board operations, so new puzzle types require new operations rather than new validation code, and implemented content-addressed deduplication using an FNV-1a fingerprint over canonicalized state, making duplicate prevention a database guarantee.
 
-- **[Multithreaded In-Memory Key-Value Store](#)**
+**[Multithreaded In-Memory Key-Value Store](#)**
 
 - **Tech:** C++, C, Linux, POSIX Sockets, Python, CMake.
 - **Impact:** Built a multithreaded server handling concurrent client access over POSIX sockets, replacing general-purpose allocation with custom memory pools sized to the workload to take allocation off the request hot path. Designed a length-prefixed binary protocol over raw TCP with framing, parsing and serialization implemented end to end, and built a Python stress-test suite covering thread safety, memory integrity and malformed input to locate throughput bottlenecks.
